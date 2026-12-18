@@ -6,18 +6,21 @@ const USAGE = [
   '  node src/app.js list [YYYY-MM]                                 các khoản chi của tháng',
   '  node src/app.js total [YYYY-MM]                                tổng theo danh mục so với hạn mức',
   '  node src/app.js delete <mã khoản chi>                          xóa một khoản chi của tháng này',
+  '  node src/app.js remain [mã danh mục]                           xem mức chi còn lại mỗi ngày trong tháng',
 ];
 
 const { listCommand } = require('./list');
 const { totalCommand } = require('./total');
 const { addCommand } = require('./add');
 const { deleteCommand } = require('./delete');
+const { remainCommand } = require('./remain');
 
 const COMMANDS = {
   list: listCommand,
   total: totalCommand,
   add: addCommand,
   delete: deleteCommand,
+  remain: remainCommand,
 };
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['list', '2026-12'].

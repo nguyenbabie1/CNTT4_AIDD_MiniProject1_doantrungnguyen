@@ -4,6 +4,7 @@
 - Chạy bộ test hợp đồng: `npm test`
 - Chạy thử lệnh trên bản sao dữ liệu (hôm nay mặc định 18/12/2026): `node scripts/try.js list 2026-12`
 - Xem tổng theo danh mục so với hạn mức: `node scripts/try.js total 2026-12`
+- Xem mức chi còn lại mỗi ngày đến hết tháng: `node scripts/try.js remain`
 - Chạy nối nhiều lệnh trên cùng một bản sao dữ liệu: `node scripts/try.js add 2026-12-18 35000 an-uong Cơm trưa + list 2026-12`
 - Chạy trực tiếp ứng dụng (chỉ dùng khi thử với biến `APP_DATA` riêng): `node src/app.js <lệnh> [tham số]`
 
