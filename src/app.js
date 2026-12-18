@@ -10,10 +10,12 @@ const USAGE = [
 
 const { listCommand } = require('./list');
 const { totalCommand } = require('./total');
+const { addCommand } = require('./add');
 
 const COMMANDS = {
   list: listCommand,
   total: totalCommand,
+  add: addCommand,
 };
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['list', '2026-12'].
